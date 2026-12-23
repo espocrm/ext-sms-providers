@@ -19,5 +19,8 @@
     },
     "GatewayAPI": {
         "senderClassName": "Espo\\Modules\\SmsProviders\\GatewayAPI\\GatewayApiSender"
+    },
+    "easysendsms": {
+        "senderClassName": "Espo\\Modules\\SmsProviders\\Easysendsms\\EasysendsmsSender"
     }
 }

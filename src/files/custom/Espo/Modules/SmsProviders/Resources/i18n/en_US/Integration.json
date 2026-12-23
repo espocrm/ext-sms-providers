@@ -26,6 +26,14 @@
         "verimorSender": "Sender Name",
         "gatewayApiToken": "API Token",
         "gatewayApiBaseUrl": "API URL",
-        "gatewayApiSender": "Sender Name"
+        "gatewayApiSender": "Sender Name",
+        "easysendsmsApiKey": "REST API Key",
+        "easysendsmsSender": "Sender ID"
+    },
+    "titles": {
+        "easysendsms": "easysendsms"
+    },
+    "help": {
+        "easysendsms": "Generate a REST API key in the easysendsms dashboard. Use an authorized sender ID and international recipient numbers. See the [REST API documentation](https://www.easysendsms.com/rest-api). SMS acceptance is not a delivery receipt."
     }
 }
