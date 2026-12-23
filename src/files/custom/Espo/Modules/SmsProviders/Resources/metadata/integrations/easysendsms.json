@@ -1,0 +1,15 @@
+{
+    "view": "views/admin/integrations/edit",
+    "fields": {
+        "easysendsmsApiKey": {
+            "type": "password",
+            "maxLength": 512,
+            "required": false
+        },
+        "easysendsmsSender": {
+            "type": "varchar",
+            "maxLength": 16,
+            "required": false
+        }
+    }
+}
